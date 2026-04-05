@@ -1,0 +1,5 @@
+# clippy.toml
+disallowed-macros = [
+  { path = "anyhow::ensure", reason = "use `if + bail!` instead for readability" },
+  { path = "anyhow::bail", reason = "use `return Err(anyhow!(...))` instead for readability" },
+]
