@@ -1,0 +1,20 @@
+
+127.0.0.1 youtube.com
+::1 youtube.com
+
+127.0.0.1 twitch.tv
+::1 twitch.tv
+
+127.0.0.1 example.com
+::1 example.com
+
+127.0.0.1 exampl.com
+::1 exampl.com
+
+127.0.0.1 123.24.23.0
+::1 123.24.23.0
+
+127.0.0.1 amazon.com
+::1 amazon.com
+127.0.0.1 abema.tv
+::1 abema.tv
