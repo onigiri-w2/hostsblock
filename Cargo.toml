@@ -8,6 +8,7 @@ name = "hostsblock"
 path = "src/main.rs"
 
 [dependencies]
+anyhow = "1"
 url = "2"
 
 [dev-dependencies]
